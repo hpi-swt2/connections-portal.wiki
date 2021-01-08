@@ -1,14 +1,16 @@
-## Team 1
+# Teams
+
+## CodeMoon und Felix
 
 PO: @j-hellenberg  
 SM: @frcroth
 
-## Team 2
+## Scrumbledore's Army
 
 PO: @inadicis  
 SM: @BlueIceshard
 
-## Team 3
+## Team ε
 
 PO: @florian-papsdorf  
 SM: @LinqLover
